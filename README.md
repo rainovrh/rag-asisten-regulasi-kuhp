@@ -26,16 +26,18 @@ Repositori resmi lampiran **Tugas Akhir / Skripsi** Program Studi Informatika, I
 
 ---
 
-## Arsitektur Sistem (5 Blok Pemrosesan Terkalibrasi)
+## Arsitektur & Alur Kerja Sistem
 
-![Arsitektur Implementasi Sistem RAG KUHP — 5 Blok Pemrosesan Terkalibrasi](docs/figures/gambar_4_5_arsitektur_5_blok_final.png)
+![Diagram Alur Kerja Sistem RAG KUHP — 2 Jalur Pemrosesan](docs/figures/fig_1_system_workflow_final.png)
 
-Alur sistem terbagi ke dalam lima blok utama yang dapat ditelusuri end-to-end:
-1. **Blok 1 — Knowledge Base & Preprocessing (Offline):** *Two-Tier Spatial & Regex Cleaner* pada 345 halaman PDF JDIH (624 pasal utuh) dan *Hierarchical Semantic Chunker* berformat Tri-Blok (`[KONTEKS REGULASI]`, `[BUNYI PASAL ASLI]`, `[PENJELASAN AUTENTIK PEMBENTUK UU]`) dengan validasi skema **Pydantic v2**.
-2. **Blok 3 — Dual Indexing & Storage (Offline):** Indeks sparse **Okapi BM25** (`k1=1.5`, `b=0.75`, tanpa stemming) dan indeks dense **IndoBERT (`indobert-base-p1`, 768-d ternormalisasi L2)** pada **FAISS `IndexFlatL2`** yang secara matematis ekuivalen dengan *Cosine Similarity*.
-3. **Blok 2 — Query Processing & Hybrid Retrieval (Online):** Validasi & normalisasi kueri hukum, pencarian paralel Top-30 BM25 + FAISS, serta penggabungan **Weighted RRF** ($w_{\text{BM25}} = 2{,}00$, $w_{\text{Dense}} = 0{,}30$, $k = 60$) dengan *Lexical Primacy Guardrail* ($s_{\text{BM25}}(d_1) \ge 12{,}0 \land s_{\text{BM25}}(d_1)/s_{\text{BM25}}(d_2) \ge 1{,}05$) untuk memilih Top-5 konteks Tri-Blok.
-4. **Blok 4 — Generasi LLM & Strict Grounding Guardrail (Online):** Perakitan prompt internal pra-LLM, inferensi berbasis **Groq Cloud API (`qwen/qwen3.8-27b`, `temperature=0.1`, `max_tokens=1024`)**, audit sitasi regex pasca-generasi, dan pemformatan jawaban terstruktur **3 Pilar** (*Kesimpulan Hukum*, *Dasar Hukum & Penalaran*, dan *Kutipan Bunyi Pasal Asli*).
-5. **Blok 5 — Antarmuka Streamlit, Evaluasi Empiris & Validasi Pakar:** Antarmuka web interaktif berorientasi *explainability*, evaluasi ablasi 50 kueri *Golden Dataset*, uji kalibrasi, uji ketahanan 26 skenario tambahan, metrik **RAGAS**, dan uji regresi 28/28 modul inti.
+Alur sistem terbagi secara tegas ke dalam dua jalur pemrosesan lintas enam tahapan fungsional (lengkapnya beserta rincian arsitektur implementasi 5 blok tersedia pada [`docs/figures/gambar_4_5_arsitektur_5_blok_final.png`](docs/figures/gambar_4_5_arsitektur_5_blok_final.png)):
+1. **Jalur 1 — Pembangunan Basis Pengetahuan & Evaluasi Metode (*Offline & Benchmark*):**
+   - **Persiapan Data:** *Two-Tier Spatial & Regex Cleaner* pada 345 halaman PDF JDIH (`624` pasal utuh, `0%` *noise*) dilanjutkan *Hierarchical Semantic Chunking* berformat Tri-Blok (`643` chunk valid Pydantic v2).
+   - **Ekstraksi Multi-Fitur:** Pembangunan paralel indeks *sparse* **Okapi BM25** (`k1=1.5`, `b=0.75`, tanpa stemming) dan indeks *dense* **IndoBERT (`indobert-base-p1`, 768-d ternormalisasi L2)** pada **FAISS `IndexFlatL2`**.
+   - **Fusi Fitur & Evaluasi Seleksi:** Penggabungan **Weighted RRF** ($w_{\text{BM25}} = 2{,}00$, $w_{\text{Dense}} = 0{,}30$, $k = 60$) + *Lexical Primacy Guardrail*, lalu diuji di atas 50 kueri *Golden Dataset* (`Hit@1`, `Hit@3`, `Hit@5`, `MRR`) untuk menetapkan **Konfigurasi Terbaik**.
+2. **Jalur 2 — Pengujian Kueri & Penyusunan Redaksi Jawaban (*Online Inference*):**
+   - **Pengujian Kueri:** Validasi batas input dan normalisasi kueri (*case folding* & retensi negasi hukum).
+   - **Inferensi & Redaksi LLM:** Penarikan Top-5 pasal menggunakan konfigurasi terbaik, perakitan redaksi berbasis **Groq Cloud API (`qwen/qwen3.8-27b`, `temperature=0.1`, `max_tokens=1024`)** yang dibatasi hanya merangkai narasi dari Top-5 pasal, validasi **Strict Grounding Guardrail** berbasis regex sitasi, serta luaran **3 Pilar Hukum** di aplikasi Streamlit.
 
 ---
 
@@ -102,6 +104,7 @@ rag-asisten-regulasi-kuhp/
 │   ├── run_fixed_size_ablation.py      # Uji sensitivitas ukuran chunk Fixed-Size (128, 256, 384, 500 token)
 │   ├── run_milestone2_evaluation.py    # Evaluasi matriks penuh, threshold Top-10 & 26 uji tambahan
 │   ├── export_box_by_box_artifacts.py  # Generator artefak bukti nyata per kotak (Kotak 1 s.d. 16)
+│   ├── generate_fig_1_paper.py         # Generator diagram alur sistem Fig. 1 (2-jalur, 300 DPI)
 │   ├── generate_gambar_4_5.py          # Generator diagram arsitektur 5 blok resolusi 300 DPI
 │   ├── generate_mib_figures.py         # Generator grafik kuantitatif 300 DPI
 │   └── run_app.py / run_api.py         # Script launcher tambahan
@@ -131,6 +134,7 @@ rag-asisten-regulasi-kuhp/
 │   └── milestone2_additional_tests.csv
 │
 ├── docs/                               # Dokumentasi teknis, laporan verifikasi, surat validasi & naskah final
+│   ├── figures/fig_1_system_workflow_final.png
 │   ├── figures/gambar_4_5_arsitektur_5_blok_final.png
 │   ├── BUKTI_METODOLOGI_PER_KOTAK.md
 │   ├── LAPORAN_KOMPARASI_THRESHOLD_UJI_TAMBAHAN.md
