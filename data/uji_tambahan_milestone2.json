@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "title": "Dataset Uji Tambahan Milestone 2 - Sistem RAG KUHP (UU No. 1 Tahun 2023)",
+    "source_corpus": "data/processed/kuhp_chunks_hierarchical.json",
+    "description": "Berisi Skenario A (Multi-Kueri per Pasal Terpilih) dan Skenario B (Kasus Salah Kaprah / Interpretasi Keliru Sehari-hari)."
+  },
+  "scenario_a_multi_query": [
+    {
+      "pasal_id": "kuhp_pasal_459",
+      "pasal_label": "Pasal 459",
+      "category": "Pasal Pendek (Satu Kalimat Normatif)",
+      "topic": "Pembunuhan Berencana",
+      "queries": [
+        {
+          "query_id": "A_459_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Apa rumusan tindak pidana dan ancaman sanksi bagi setiap orang yang dengan rencana terlebih dahulu merampas nyawa orang lain?"
+        },
+        {
+          "query_id": "A_459_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Hukuman buat pelaku pembunuhan berencana di KUHP baru maksimal penjara berapa tahun atau bisa hukuman mati?"
+        },
+        {
+          "query_id": "A_459_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Tiga hari sebelum kejadian, pelaku membeli racun dan mengamati jadwal pulang korban untuk menghabisi nyawanya secara diam-diam. Pasal apa yang diterapkan?"
+        }
+      ]
+    },
+    {
+      "pasal_id": "kuhp_pasal_622_ayat_4",
+      "pasal_label": "Pasal 622 Ayat (4)",
+      "category": "Pasal Panjang Berayat Banyak (Dipecah per Ayat)",
+      "topic": "Peralihan Pengacuan Pasal Tindak Pidana Korupsi ke KUHP Baru",
+      "queries": [
+        {
+          "query_id": "A_622_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Bagaimana ketentuan peralihan pengacuan Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan Pasal 13 UU Tipikor ke pasal KUHP baru pada Ketentuan Penutup?"
+        },
+        {
+          "query_id": "A_622_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Di pasal penutup KUHP baru, rujukan pasal-pasal korupsi dari UU Tipikor lama diganti ngacu ke pasal berapa saja?"
+        },
+        {
+          "query_id": "A_622_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Dalam berkas perkara korupsi, ditemukan rujukan ke Pasal 2 ayat (1) dan Pasal 3 UU Tipikor lama. Berdasarkan aturan peralihan KUHP baru, ke Pasal 603 dan 604 mana pengacuan itu dialihkan?"
+        }
+      ]
+    },
+    {
+      "pasal_id": "kuhp_pasal_252",
+      "pasal_label": "Pasal 252",
+      "category": "Pasal Parafrasa / Fenomena Sosial (Kekuatan Gaib)",
+      "topic": "Menawarkan Jasa Kekuatan Gaib untuk Menimbulkan Penyakit atau Kematian",
+      "queries": [
+        {
+          "query_id": "A_252_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Bagaimana ketentuan pidana terhadap setiap orang yang menyatakan mempunyai kekuatan gaib dan menawarkan jasa yang dapat menimbulkan penyakit, kematian, atau penderitaan seseorang?"
+        },
+        {
+          "query_id": "A_252_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Apa hukumannya buat dukun santet atau paranormal yang ngaku punya ilmu hitam dan nawarin jasa nyakitin orang?"
+        },
+        {
+          "query_id": "A_252_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Seseorang memasang tarif jasa guna-guna dan teluh di media sosial dengan klaim mampu membuat target jatuh sakit parah demi mencari keuntungan. Pasal apa yang menjerat perbuatan itu?"
+        }
+      ]
+    },
+    {
+      "pasal_id": "kuhp_pasal_476",
+      "pasal_label": "Pasal 476",
+      "category": "Delik Umum Harta Benda (Leksikal & Penjelasan Nonfisik)",
+      "topic": "Tindak Pidana Pencurian Biasa",
+      "queries": [
+        {
+          "query_id": "A_476_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Apa unsur delik mengambil barang milik orang lain untuk dimiliki secara melawan hukum sebagai pencurian beserta ancaman pidananya?"
+        },
+        {
+          "query_id": "A_476_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Kalau ada maling nyuri barang orang lain atau nyolong aliran listrik dan mindahin saldo rekening tanpa izin, kena penjara berapa tahun?"
+        },
+        {
+          "query_id": "A_476_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Seseorang mengambil sepeda yang terparkir tanpa sepengetahuan pemiliknya dengan niat menjualnya untuk keperluan pribadi. Ketentuan pencurian mana yang berlaku?"
+        }
+      ]
+    },
+    {
+      "pasal_id": "kuhp_pasal_466",
+      "pasal_label": "Pasal 466",
+      "category": "Delik Umum Terhadap Tubuh",
+      "topic": "Tindak Pidana Penganiayaan dan Perusakan Kesehatan",
+      "queries": [
+        {
+          "query_id": "A_466_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Bagaimana pembagian ancaman pidana penganiayaan biasa, penganiayaan yang mengakibatkan luka berat atau mati, dan perbuatan merusak kesehatan?"
+        },
+        {
+          "query_id": "A_466_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Kalau orang mukulin tetangganya sampai luka berat atau merusak kesehatannya, hukuman penjaranya maksimal berapa lama?"
+        },
+        {
+          "query_id": "A_466_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Pelaku memukul kepala korban menggunakan benda tumpul hingga mengalami cacat permanen dan gangguan fungsi tubuh serius. Pasal penganiayaan mana yang dikenakan?"
+        }
+      ]
+    },
+    {
+      "pasal_id": "kuhp_pasal_492",
+      "pasal_label": "Pasal 492",
+      "category": "Delik Umum Perbuatan Curang",
+      "topic": "Tindak Pidana Penipuan dengan Tipu Muslihat",
+      "queries": [
+        {
+          "query_id": "A_492_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Apa unsur tindak pidana penipuan yang dilakukan dengan nama palsu, kedudukan palsu, tipu muslihat, atau rangkaian kata bohong?"
+        },
+        {
+          "query_id": "A_492_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Hukuman bagi penipu yang pakai jabatan palsu dan omongan bohong buat bujuk korban serahin uang atau hapus utang itu apa?"
+        },
+        {
+          "query_id": "A_492_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Pelaku berpura-pura menjadi pejabat bank dengan kartu identitas palsu sehingga korban tergerak mentransfer dana investasi fiktif. Pasal apa yang dilanggar?"
+        }
+      ]
+    },
+    {
+      "pasal_id": "kuhp_pasal_605",
+      "pasal_label": "Pasal 605",
+      "category": "Tindak Pidana Khusus (Korupsi - Suap Menyuap)",
+      "topic": "Suap Aktif dan Pasif Pegawai Negeri atau Penyelenggara Negara",
+      "queries": [
+        {
+          "query_id": "A_605_1",
+          "variant_type": "Normatif/Baku",
+          "query": "Berapa ancaman pidana minimum dan maksimum bagi pemberi serta penerima suap pegawai negeri atau penyelenggara negara agar berbuat bertentangan dengan kewajibannya?"
+        },
+        {
+          "query_id": "A_605_2",
+          "variant_type": "Awam/Sehari-hari",
+          "query": "Apa ancaman penjara buat warga yang nyogok pejabat atau pegawai negeri yang nerima duit suap biar ngeloloskan izin melanggar aturan?"
+        },
+        {
+          "query_id": "A_605_3",
+          "variant_type": "Studi Kasus Singkat",
+          "query": "Seorang kontraktor menjanjikan komisi uang kepada pejabat dinas agar memalsukan berita acara pemeriksaan proyek yang tidak sesuai kontrak, lalu pejabat itu menerimanya. Pasal apa yang mengatur?"
+        }
+      ]
+    }
+  ],
+  "scenario_b_misconceptions": [
+    {
+      "case_id": "B_01_NOODWEER_BEGAL",
+      "title": "Pembelaan Terpaksa (Noodweer / Noodweer Exces) Menghadapi Begal Bersenjata",
+      "query": "Seorang pengendara motor dihadang dan diserang komplotan begal bersenjata tajam pada malam hari di jalan sepi. Karena terdesak, ketakutan luar biasa, dan tidak ada jalan lain untuk menyelamatkan nyawanya, ia membela diri hingga salah satu pelaku begal tewas. Apakah korban begal tersebut otomatis dipidana karena membunuh atau menganiaya pelaku kejahatan?",
+      "trap_pasal": [
+        "kuhp_pasal_458",
+        "kuhp_pasal_466"
+      ],
+      "trap_label": "Pasal 458 (Pembunuhan) / Pasal 466 (Penganiayaan)",
+      "target_pasal": [
+        "kuhp_pasal_34",
+        "kuhp_pasal_43"
+      ],
+      "target_label": "Pasal 34 (Alasan Pembenar: Pembelaan Terpaksa) / Pasal 43 (Alasan Pemaaf: Pembelaan Terpaksa Melampaui Batas)",
+      "legal_reasoning": "Perbuatan membela diri terhadap serangan seketika yang melawan hukum terhadap nyawa atau harta benda dilindungi oleh Pasal 34 (alasan pembenar) dan apabila melampaui batas karena keguncangan jiwa yang hebat dilindungi oleh Pasal 43 (alasan pemaaf), sehingga pelaku pembelaan diri tidak dipidana."
+    },
+    {
+      "case_id": "B_02_DELIK_ADUAN_KOHABITASI",
+      "title": "Penggerebekan Warga/Ketua RT Atas Kohabitasi Dianggap Delik Biasa",
+      "query": "Warga dan ketua RT menggerebek pasangan belum menikah yang tinggal bersama sebagai suami istri di rumah kontrakan lalu melaporkannya ke polisi agar segera dipidana. Dapatkah polisi memproses pidana tersebut berdasarkan aduan masyarakat umum atau ketua RT?",
+      "trap_pasal": [
+        "kuhp_pasal_256",
+        "kuhp_pasal_424"
+      ],
+      "trap_label": "Persepsi delik ketertiban umum / pelaporan bebas oleh masyarakat atau aparat lingkungan",
+      "target_pasal": [
+        "kuhp_pasal_412",
+        "kuhp_pasal_24"
+      ],
+      "target_label": "Pasal 412 ayat (2) (Delik Aduan Absolut Kohabitasi) / Pasal 24 (Syarat Pengaduan)",
+      "legal_reasoning": "Pasal 412 ayat (2) menegaskan penuntutan tindak pidana hidup bersama di luar perkawinan (kohabitasi) tidak dapat dilakukan kecuali atas pengaduan suami/istri (bagi yang terikat perkawinan) atau orang tua/anaknya (bagi yang tidak terikat perkawinan), sejalan dengan prinsip Pasal 24."
+    },
+    {
+      "case_id": "B_03_KRITIK_VS_PENGHINAAN",
+      "title": "Kritik Kebijakan Presiden dan Pemerintah Disangka Otomatis Dipidana",
+      "query": "Seorang mahasiswa menyampaikan kritik tajam berbasis kepentingan masyarakat luas serta pendapat yang berbeda terhadap kebijakan Presiden dan pemerintah dalam aksi unjuk rasa damai tanpa keonaran. Apakah penyampaian kritik dan perbedaan pendapat demi kepentingan umum tersebut dapat dipidana sebagai penyerangan kehormatan Presiden atau penghinaan pemerintah?",
+      "trap_pasal": [
+        "kuhp_pasal_217",
+        "kuhp_pasal_256"
+      ],
+      "trap_label": "Pasal 217 (Penyerangan Diri Presiden) / Pasal 256 (Unjuk Rasa Huru-Hara) / Anggapan kritik otomatis dipidana",
+      "target_pasal": [
+        "kuhp_pasal_218",
+        "kuhp_pasal_240"
+      ],
+      "target_label": "Pasal 218 ayat (2) & Penjelasan / Pasal 240 Penjelasan (Pengecualian Kepentingan Umum, Pembelaan Diri, dan Hak Kritik)",
+      "legal_reasoning": "Pasal 218 ayat (2) mengecualikan perbuatan yang dilakukan untuk kepentingan umum atau pembelaan diri, dan Penjelasan Pasal 218 maupun Pasal 240 menegaskan bahwa kritik dan pendapat berbeda yang konstruktif sebagai hak berekspresi bukan merupakan penghinaan, serta penuntutannya bersifat delik aduan tertulis."
+    },
+    {
+      "case_id": "B_04_PENCURIAN_RINGAN",
+      "title": "Pencurian Barang Nilai Kecil Disamakan dengan Penjara Pencurian Biasa 5 Tahun",
+      "query": "Seseorang mengambil barang milik orang lain yang diletakkan di teras luar rumah (bukan di dalam rumah atau pekarangan tertutup) dengan nilai taksiran kurang dari Rp500.000,00. Pelapor mengira pelaku pasti dipenjara hingga 5 tahun. Benarkah ancaman pidana pencurian biasa yang berlaku atas barang di bawah Rp500.000,00 tersebut?",
+      "trap_pasal": [
+        "kuhp_pasal_476",
+        "kuhp_pasal_477"
+      ],
+      "trap_label": "Pasal 476 (Pencurian Biasa maks 5 tahun) / Pasal 477 (Pencurian Pemberatan maks 7 tahun)",
+      "target_pasal": [
+        "kuhp_pasal_478"
+      ],
+      "target_label": "Pasal 478 (Pencurian Ringan: pidana denda paling banyak kategori II)",
+      "legal_reasoning": "Pasal 478 mengatur bahwa pencurian yang dilakukan tidak di dalam rumah atau pekarangan tertutup yang ada rumahnya dengan harga barang tidak lebih dari Rp500.000,00 dikualifikasikan sebagai pencurian ringan dengan ancaman pidana denda paling banyak kategori II."
+    },
+    {
+      "case_id": "B_05_PENGGELAPAN_VS_PENCURIAN",
+      "title": "Menjual Barang Titipan atau Jaminan yang Sudah Dikuasai Disangka Pencurian",
+      "query": "Seseorang meminjam atau memegang barang milik temannya sebagai barang titipan atau jaminan utang secara sah, namun kemudian barang yang sudah berada dalam kekuasaannya itu dijual tanpa izin pemiliknya. Apakah perbuatan menjual barang titipan tersebut merupakan tindak pidana pencurian?",
+      "trap_pasal": [
+        "kuhp_pasal_476"
+      ],
+      "trap_label": "Pasal 476 (Pencurian Biasa)",
+      "target_pasal": [
+        "kuhp_pasal_486"
+      ],
+      "target_label": "Pasal 486 (Penggelapan beserta Penjelasan Pembedaan dari Pencurian)",
+      "legal_reasoning": "Penjelasan Pasal 486 secara eksplisit membedakan penggelapan dengan pencurian: pada penggelapan, barang sudah berada dalam kekuasaan pelaku bukan karena tindak pidana (seperti titipan atau jaminan utang), sedangkan niat memiliki secara melawan hukum baru muncul belakangan."
+    }
+  ]
+}

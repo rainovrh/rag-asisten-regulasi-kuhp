@@ -1,6 +1,7 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyc
 *$py.class
 *.so
 .Python
@@ -8,6 +9,7 @@ env/
 venv/
 .venv/
 env_ta/
+env_win/
 env.bak/
 venv.bak/
 
@@ -40,9 +42,10 @@ coverage.xml
 .ipynb_checkpoints
 *.ipynb
 
-# IDE
+# IDE & Local Agent Tooling
 .vscode/
 .idea/
+.kilo/
 *.swp
 *.swo
 *~
@@ -51,7 +54,7 @@ coverage.xml
 .settings/
 .metadata/
 
-# OS
+# OS & Office Lock Files
 .DS_Store
 .DS_Store?
 ._*
@@ -60,48 +63,61 @@ coverage.xml
 ehthumbs.db
 Thumbs.db
 Desktop.ini
+.~lock.*
+.fuse_hidden*
+~$*.docx
+~$*.xlsx
+~$*.pptx
 
-# Logs
-logs/
+# Logs (preserve evaluation CSV artifacts in logs/comparison/, ignore runtime logs & backups)
+logs/*
+!logs/comparison/
+logs/comparison/*backup*
+logs/comparison/*.bak
 *.log
 
-# Data files (large files, use git LFS if needed)
+# Data files (large generated indexes & processed corpora can be rebuilt via scripts)
 data/indexes/
 data/processed/
 *.faiss
 *.pkl
 *.sqlite3
 
-# Environment variables
+# Environment variables & Secrets
 .env
-.env.local
-.env.*.local
-
-# Secrets
+.env.*
+!.env.example
 *.pem
 *.key
 *.p12
 
-# Temporary files
+# Temporary & Backup files
 tmp/
 temp/
 *.tmp
 *.bak
-*.swp
+*.bak[0-9]
+*backup*.docx
+*backup*.csv
 
 # Streamlit
 .streamlit/
 
-# Thesis documents (kept local, not in repo)
+# Thesis backups, superseded old drafts, and local presentation/proposal archives
 docs/proposal/
 docs/presentations/
 reports/
+docs/152023007_*backup*.docx
+docs/152023007_*_rev*.docx
+docs/152023007_*_rev*.pdf
+docs/152023007_Buku_TA_Rainova_Rahaniawan_FINAL.docx
+docs/152023007_Buku_TA_Rainova_Rahaniawan_FINAL.pdf
 
 # Frontend dependencies
 node_modules/
 frontend/node_modules/
 
-# Model cache
+# Model cache (IndoBERT local weights downloaded separately)
 .cache/
 huggingface/
 models/

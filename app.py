@@ -199,7 +199,7 @@ def render_sidebar():
                 """
                 <div class="metric-card">
                     <div class="metric-title">Relevance</div>
-                    <div class="metric-value" style="color: #2563eb;">87.56%</div>
+                    <div class="metric-value" style="color: #2563eb;">94.80%</div>
                 </div>
                 """,
                 unsafe_allow_html=True,
@@ -208,7 +208,7 @@ def render_sidebar():
                 """
                 <div class="metric-card">
                     <div class="metric-title">Citation Acc.</div>
-                    <div class="metric-value" style="color: #2563eb;">100%</div>
+                    <div class="metric-value" style="color: #2563eb;">93.57%</div>
                 </div>
                 """,
                 unsafe_allow_html=True,
@@ -220,7 +220,7 @@ def render_sidebar():
             """
             - **Basis Data**: UU No. 1 Tahun 2023 (624 Pasal, 643 Chunks)
             - **Tafsir Autentik**: 292 Penjelasan Pasal Tersinkronisasi
-            - **Representasi**: IndoBERT Embedding (IndexFlatIP Cosine) + BM25 Lexical
+            - **Representasi**: IndoBERT Embedding (IndexFlatL2 (Cosine)) + BM25 Lexical
             - **Fusi**: Weighted RRF ($w_{\\text{bm25}}=2.0, w_{\\text{dense}}=0.3$) + Gated Primacy
             - **LLM Engine**: Groq Cloud API (`qwen/qwen3.8-27b`)
             - **Guardrail**: Strict Regex Legal Grounding

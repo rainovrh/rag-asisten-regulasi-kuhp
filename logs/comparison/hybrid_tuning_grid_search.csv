@@ -1,0 +1,471 @@
+strategy,params,Hit@1,Hit@3,Hit@5,MRR
+Weighted RRF,"k=10, w_b=1.0, w_d=0.1",0.56,0.78,0.82,0.67
+Weighted RRF,"k=10, w_b=1.0, w_d=0.2",0.5,0.76,0.84,0.639
+Weighted RRF,"k=10, w_b=1.0, w_d=0.3",0.44,0.76,0.88,0.6123333333333334
+Weighted RRF,"k=10, w_b=1.0, w_d=0.4",0.42,0.74,0.88,0.585
+Weighted RRF,"k=10, w_b=1.0, w_d=0.5",0.4,0.76,0.88,0.5823333333333334
+Weighted RRF,"k=10, w_b=1.0, w_d=0.7",0.32,0.7,0.86,0.5226666666666666
+Weighted RRF,"k=10, w_b=1.0, w_d=1.0",0.3,0.62,0.8,0.48200000000000004
+Weighted RRF,"k=10, w_b=1.2, w_d=0.1",0.58,0.78,0.82,0.6766666666666667
+Weighted RRF,"k=10, w_b=1.2, w_d=0.2",0.52,0.78,0.84,0.6506666666666666
+Weighted RRF,"k=10, w_b=1.2, w_d=0.3",0.48,0.76,0.86,0.6273333333333333
+Weighted RRF,"k=10, w_b=1.2, w_d=0.4",0.44,0.74,0.88,0.6106666666666667
+Weighted RRF,"k=10, w_b=1.2, w_d=0.5",0.42,0.74,0.88,0.5873333333333334
+Weighted RRF,"k=10, w_b=1.2, w_d=0.7",0.38,0.7,0.86,0.5613333333333334
+Weighted RRF,"k=10, w_b=1.2, w_d=1.0",0.32,0.7,0.8,0.501
+Weighted RRF,"k=10, w_b=1.5, w_d=0.1",0.58,0.78,0.82,0.6733333333333333
+Weighted RRF,"k=10, w_b=1.5, w_d=0.2",0.54,0.76,0.82,0.6583333333333333
+Weighted RRF,"k=10, w_b=1.5, w_d=0.3",0.5,0.76,0.84,0.639
+Weighted RRF,"k=10, w_b=1.5, w_d=0.4",0.44,0.76,0.86,0.6106666666666667
+Weighted RRF,"k=10, w_b=1.5, w_d=0.5",0.44,0.76,0.88,0.6123333333333334
+Weighted RRF,"k=10, w_b=1.5, w_d=0.7",0.4,0.76,0.88,0.5823333333333334
+Weighted RRF,"k=10, w_b=1.5, w_d=1.0",0.36,0.7,0.86,0.547
+Weighted RRF,"k=10, w_b=2.0, w_d=0.1",0.58,0.78,0.82,0.6733333333333333
+Weighted RRF,"k=10, w_b=2.0, w_d=0.2",0.56,0.78,0.82,0.67
+Weighted RRF,"k=10, w_b=2.0, w_d=0.3",0.54,0.78,0.82,0.6566666666666667
+Weighted RRF,"k=10, w_b=2.0, w_d=0.4",0.5,0.76,0.84,0.639
+Weighted RRF,"k=10, w_b=2.0, w_d=0.5",0.48,0.76,0.86,0.6306666666666667
+Weighted RRF,"k=10, w_b=2.0, w_d=0.7",0.42,0.74,0.88,0.5906666666666667
+Weighted RRF,"k=10, w_b=2.0, w_d=1.0",0.4,0.76,0.88,0.5823333333333334
+Weighted RRF,"k=10, w_b=2.5, w_d=0.1",0.58,0.78,0.82,0.6733333333333333
+Weighted RRF,"k=10, w_b=2.5, w_d=0.2",0.58,0.78,0.82,0.6766666666666667
+Weighted RRF,"k=10, w_b=2.5, w_d=0.3",0.56,0.78,0.82,0.67
+Weighted RRF,"k=10, w_b=2.5, w_d=0.4",0.52,0.78,0.84,0.6506666666666666
+Weighted RRF,"k=10, w_b=2.5, w_d=0.5",0.5,0.76,0.84,0.639
+Weighted RRF,"k=10, w_b=2.5, w_d=0.7",0.44,0.76,0.86,0.6083333333333334
+Weighted RRF,"k=10, w_b=2.5, w_d=1.0",0.42,0.74,0.88,0.585
+Weighted RRF,"k=20, w_b=1.0, w_d=0.1",0.5,0.78,0.82,0.64
+Weighted RRF,"k=20, w_b=1.0, w_d=0.2",0.42,0.76,0.88,0.599
+Weighted RRF,"k=20, w_b=1.0, w_d=0.3",0.4,0.74,0.88,0.5773333333333334
+Weighted RRF,"k=20, w_b=1.0, w_d=0.4",0.36,0.68,0.86,0.5386666666666666
+Weighted RRF,"k=20, w_b=1.0, w_d=0.5",0.34,0.64,0.86,0.5223333333333333
+Weighted RRF,"k=20, w_b=1.0, w_d=0.7",0.32,0.6,0.8,0.495
+Weighted RRF,"k=20, w_b=1.0, w_d=1.0",0.3,0.56,0.68,0.446
+Weighted RRF,"k=20, w_b=1.2, w_d=0.1",0.56,0.78,0.82,0.67
+Weighted RRF,"k=20, w_b=1.2, w_d=0.2",0.44,0.76,0.86,0.6073333333333334
+Weighted RRF,"k=20, w_b=1.2, w_d=0.3",0.44,0.76,0.88,0.6033333333333334
+Weighted RRF,"k=20, w_b=1.2, w_d=0.4",0.36,0.72,0.88,0.5579999999999999
+Weighted RRF,"k=20, w_b=1.2, w_d=0.5",0.36,0.68,0.86,0.5386666666666666
+Weighted RRF,"k=20, w_b=1.2, w_d=0.7",0.32,0.62,0.8,0.491
+Weighted RRF,"k=20, w_b=1.2, w_d=1.0",0.32,0.6,0.74,0.4733333333333334
+Weighted RRF,"k=20, w_b=1.5, w_d=0.1",0.56,0.8,0.82,0.6716666666666667
+Weighted RRF,"k=20, w_b=1.5, w_d=0.2",0.44,0.76,0.84,0.6056666666666667
+Weighted RRF,"k=20, w_b=1.5, w_d=0.3",0.42,0.76,0.88,0.599
+Weighted RRF,"k=20, w_b=1.5, w_d=0.4",0.42,0.72,0.88,0.5866666666666667
+Weighted RRF,"k=20, w_b=1.5, w_d=0.5",0.36,0.72,0.88,0.5579999999999999
+Weighted RRF,"k=20, w_b=1.5, w_d=0.7",0.36,0.68,0.86,0.5356666666666667
+Weighted RRF,"k=20, w_b=1.5, w_d=1.0",0.32,0.6,0.8,0.496
+Weighted RRF,"k=20, w_b=2.0, w_d=0.1",0.56,0.78,0.82,0.67
+Weighted RRF,"k=20, w_b=2.0, w_d=0.2",0.5,0.78,0.82,0.64
+Weighted RRF,"k=20, w_b=2.0, w_d=0.3",0.44,0.76,0.84,0.6056666666666667
+Weighted RRF,"k=20, w_b=2.0, w_d=0.4",0.42,0.76,0.88,0.599
+Weighted RRF,"k=20, w_b=2.0, w_d=0.5",0.44,0.76,0.88,0.6033333333333334
+Weighted RRF,"k=20, w_b=2.0, w_d=0.7",0.36,0.72,0.88,0.5493333333333333
+Weighted RRF,"k=20, w_b=2.0, w_d=1.0",0.34,0.64,0.86,0.5223333333333333
+Weighted RRF,"k=20, w_b=2.5, w_d=0.1",0.58,0.78,0.82,0.6733333333333333
+Weighted RRF,"k=20, w_b=2.5, w_d=0.2",0.56,0.78,0.82,0.67
+Weighted RRF,"k=20, w_b=2.5, w_d=0.3",0.44,0.76,0.84,0.609
+Weighted RRF,"k=20, w_b=2.5, w_d=0.4",0.44,0.76,0.86,0.6073333333333334
+Weighted RRF,"k=20, w_b=2.5, w_d=0.5",0.42,0.76,0.88,0.599
+Weighted RRF,"k=20, w_b=2.5, w_d=0.7",0.4,0.74,0.88,0.5816666666666667
+Weighted RRF,"k=20, w_b=2.5, w_d=1.0",0.36,0.68,0.86,0.5386666666666666
+Weighted RRF,"k=30, w_b=1.0, w_d=0.1",0.44,0.76,0.84,0.6023333333333334
+Weighted RRF,"k=30, w_b=1.0, w_d=0.2",0.38,0.72,0.88,0.5656666666666667
+Weighted RRF,"k=30, w_b=1.0, w_d=0.3",0.38,0.68,0.88,0.556
+Weighted RRF,"k=30, w_b=1.0, w_d=0.4",0.34,0.62,0.8,0.502
+Weighted RRF,"k=30, w_b=1.0, w_d=0.5",0.32,0.6,0.78,0.4843333333333333
+Weighted RRF,"k=30, w_b=1.0, w_d=0.7",0.32,0.56,0.72,0.4693333333333333
+Weighted RRF,"k=30, w_b=1.0, w_d=1.0",0.28,0.56,0.68,0.43266666666666664
+Weighted RRF,"k=30, w_b=1.2, w_d=0.1",0.46,0.76,0.82,0.615
+Weighted RRF,"k=30, w_b=1.2, w_d=0.2",0.4,0.72,0.88,0.5856666666666667
+Weighted RRF,"k=30, w_b=1.2, w_d=0.3",0.38,0.72,0.88,0.5636666666666666
+Weighted RRF,"k=30, w_b=1.2, w_d=0.4",0.36,0.64,0.86,0.5386666666666666
+Weighted RRF,"k=30, w_b=1.2, w_d=0.5",0.34,0.62,0.8,0.501
+Weighted RRF,"k=30, w_b=1.2, w_d=0.7",0.32,0.6,0.76,0.47733333333333333
+Weighted RRF,"k=30, w_b=1.2, w_d=1.0",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=30, w_b=1.5, w_d=0.1",0.52,0.78,0.82,0.65
+Weighted RRF,"k=30, w_b=1.5, w_d=0.2",0.42,0.76,0.86,0.5973333333333334
+Weighted RRF,"k=30, w_b=1.5, w_d=0.3",0.38,0.72,0.88,0.5656666666666667
+Weighted RRF,"k=30, w_b=1.5, w_d=0.4",0.38,0.72,0.88,0.5593333333333333
+Weighted RRF,"k=30, w_b=1.5, w_d=0.5",0.36,0.64,0.86,0.5386666666666666
+Weighted RRF,"k=30, w_b=1.5, w_d=0.7",0.32,0.6,0.78,0.4886666666666667
+Weighted RRF,"k=30, w_b=1.5, w_d=1.0",0.32,0.56,0.72,0.4693333333333333
+Weighted RRF,"k=30, w_b=2.0, w_d=0.1",0.56,0.8,0.82,0.6716666666666667
+Weighted RRF,"k=30, w_b=2.0, w_d=0.2",0.44,0.76,0.84,0.6023333333333334
+Weighted RRF,"k=30, w_b=2.0, w_d=0.3",0.42,0.76,0.88,0.599
+Weighted RRF,"k=30, w_b=2.0, w_d=0.4",0.38,0.72,0.88,0.5656666666666667
+Weighted RRF,"k=30, w_b=2.0, w_d=0.5",0.38,0.72,0.88,0.5636666666666666
+Weighted RRF,"k=30, w_b=2.0, w_d=0.7",0.36,0.64,0.86,0.5376666666666666
+Weighted RRF,"k=30, w_b=2.0, w_d=1.0",0.32,0.6,0.78,0.4843333333333333
+Weighted RRF,"k=30, w_b=2.5, w_d=0.1",0.56,0.78,0.82,0.67
+Weighted RRF,"k=30, w_b=2.5, w_d=0.2",0.46,0.78,0.82,0.6166666666666667
+Weighted RRF,"k=30, w_b=2.5, w_d=0.3",0.42,0.76,0.86,0.5973333333333334
+Weighted RRF,"k=30, w_b=2.5, w_d=0.4",0.4,0.74,0.88,0.5873333333333334
+Weighted RRF,"k=30, w_b=2.5, w_d=0.5",0.38,0.72,0.88,0.5656666666666667
+Weighted RRF,"k=30, w_b=2.5, w_d=0.7",0.38,0.7,0.88,0.5576666666666666
+Weighted RRF,"k=30, w_b=2.5, w_d=1.0",0.34,0.62,0.8,0.502
+Weighted RRF,"k=40, w_b=1.0, w_d=0.1",0.42,0.76,0.86,0.5973333333333334
+Weighted RRF,"k=40, w_b=1.0, w_d=0.2",0.38,0.74,0.88,0.5653333333333334
+Weighted RRF,"k=40, w_b=1.0, w_d=0.3",0.36,0.62,0.8,0.5173333333333333
+Weighted RRF,"k=40, w_b=1.0, w_d=0.4",0.34,0.6,0.78,0.4943333333333333
+Weighted RRF,"k=40, w_b=1.0, w_d=0.5",0.32,0.58,0.72,0.4676666666666667
+Weighted RRF,"k=40, w_b=1.0, w_d=0.7",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=40, w_b=1.0, w_d=1.0",0.28,0.56,0.66,0.4286666666666667
+Weighted RRF,"k=40, w_b=1.2, w_d=0.1",0.42,0.76,0.84,0.5923333333333334
+Weighted RRF,"k=40, w_b=1.2, w_d=0.2",0.34,0.76,0.88,0.5546666666666666
+Weighted RRF,"k=40, w_b=1.2, w_d=0.3",0.38,0.64,0.86,0.5486666666666666
+Weighted RRF,"k=40, w_b=1.2, w_d=0.4",0.34,0.62,0.78,0.5013333333333333
+Weighted RRF,"k=40, w_b=1.2, w_d=0.5",0.32,0.6,0.78,0.479
+Weighted RRF,"k=40, w_b=1.2, w_d=0.7",0.32,0.56,0.7,0.462
+Weighted RRF,"k=40, w_b=1.2, w_d=1.0",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=40, w_b=1.5, w_d=0.1",0.48,0.76,0.82,0.6216666666666666
+Weighted RRF,"k=40, w_b=1.5, w_d=0.2",0.4,0.7,0.88,0.5806666666666667
+Weighted RRF,"k=40, w_b=1.5, w_d=0.3",0.38,0.74,0.88,0.5653333333333334
+Weighted RRF,"k=40, w_b=1.5, w_d=0.4",0.38,0.64,0.86,0.5476666666666666
+Weighted RRF,"k=40, w_b=1.5, w_d=0.5",0.34,0.62,0.78,0.5013333333333333
+Weighted RRF,"k=40, w_b=1.5, w_d=0.7",0.32,0.6,0.76,0.474
+Weighted RRF,"k=40, w_b=1.5, w_d=1.0",0.32,0.56,0.7,0.4653333333333333
+Weighted RRF,"k=40, w_b=2.0, w_d=0.1",0.52,0.78,0.82,0.65
+Weighted RRF,"k=40, w_b=2.0, w_d=0.2",0.42,0.76,0.86,0.5973333333333334
+Weighted RRF,"k=40, w_b=2.0, w_d=0.3",0.36,0.72,0.88,0.5579999999999999
+Weighted RRF,"k=40, w_b=2.0, w_d=0.4",0.38,0.74,0.88,0.5653333333333334
+Weighted RRF,"k=40, w_b=2.0, w_d=0.5",0.38,0.64,0.86,0.5486666666666666
+Weighted RRF,"k=40, w_b=2.0, w_d=0.7",0.34,0.62,0.78,0.5003333333333333
+Weighted RRF,"k=40, w_b=2.0, w_d=1.0",0.32,0.58,0.72,0.4676666666666667
+Weighted RRF,"k=40, w_b=2.5, w_d=0.1",0.54,0.8,0.82,0.665
+Weighted RRF,"k=40, w_b=2.5, w_d=0.2",0.42,0.76,0.84,0.5923333333333334
+Weighted RRF,"k=40, w_b=2.5, w_d=0.3",0.4,0.72,0.88,0.5856666666666667
+Weighted RRF,"k=40, w_b=2.5, w_d=0.4",0.36,0.72,0.88,0.5579999999999999
+Weighted RRF,"k=40, w_b=2.5, w_d=0.5",0.38,0.74,0.88,0.5653333333333334
+Weighted RRF,"k=40, w_b=2.5, w_d=0.7",0.36,0.64,0.86,0.531
+Weighted RRF,"k=40, w_b=2.5, w_d=1.0",0.34,0.6,0.78,0.4943333333333333
+Weighted RRF,"k=50, w_b=1.0, w_d=0.1",0.4,0.72,0.88,0.5823333333333334
+Weighted RRF,"k=50, w_b=1.0, w_d=0.2",0.38,0.64,0.86,0.5486666666666666
+Weighted RRF,"k=50, w_b=1.0, w_d=0.3",0.36,0.6,0.78,0.5063333333333333
+Weighted RRF,"k=50, w_b=1.0, w_d=0.4",0.32,0.58,0.74,0.4683333333333334
+Weighted RRF,"k=50, w_b=1.0, w_d=0.5",0.32,0.56,0.7,0.462
+Weighted RRF,"k=50, w_b=1.0, w_d=0.7",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=50, w_b=1.0, w_d=1.0",0.28,0.56,0.66,0.42200000000000004
+Weighted RRF,"k=50, w_b=1.2, w_d=0.1",0.4,0.76,0.86,0.5873333333333334
+Weighted RRF,"k=50, w_b=1.2, w_d=0.2",0.38,0.76,0.88,0.5703333333333334
+Weighted RRF,"k=50, w_b=1.2, w_d=0.3",0.36,0.62,0.8,0.5163333333333333
+Weighted RRF,"k=50, w_b=1.2, w_d=0.4",0.34,0.58,0.78,0.49166666666666664
+Weighted RRF,"k=50, w_b=1.2, w_d=0.5",0.32,0.58,0.72,0.4643333333333333
+Weighted RRF,"k=50, w_b=1.2, w_d=0.7",0.32,0.56,0.7,0.462
+Weighted RRF,"k=50, w_b=1.2, w_d=1.0",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=50, w_b=1.5, w_d=0.1",0.44,0.76,0.84,0.6023333333333334
+Weighted RRF,"k=50, w_b=1.5, w_d=0.2",0.34,0.72,0.88,0.5479999999999999
+Weighted RRF,"k=50, w_b=1.5, w_d=0.3",0.38,0.64,0.86,0.5486666666666666
+Weighted RRF,"k=50, w_b=1.5, w_d=0.4",0.36,0.62,0.78,0.5123333333333333
+Weighted RRF,"k=50, w_b=1.5, w_d=0.5",0.34,0.58,0.78,0.49166666666666664
+Weighted RRF,"k=50, w_b=1.5, w_d=0.7",0.32,0.56,0.72,0.466
+Weighted RRF,"k=50, w_b=1.5, w_d=1.0",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=50, w_b=2.0, w_d=0.1",0.48,0.78,0.82,0.6233333333333334
+Weighted RRF,"k=50, w_b=2.0, w_d=0.2",0.4,0.72,0.88,0.5823333333333334
+Weighted RRF,"k=50, w_b=2.0, w_d=0.3",0.34,0.76,0.88,0.5546666666666666
+Weighted RRF,"k=50, w_b=2.0, w_d=0.4",0.38,0.64,0.86,0.5486666666666666
+Weighted RRF,"k=50, w_b=2.0, w_d=0.5",0.36,0.62,0.8,0.5163333333333333
+Weighted RRF,"k=50, w_b=2.0, w_d=0.7",0.34,0.6,0.78,0.4956666666666667
+Weighted RRF,"k=50, w_b=2.0, w_d=1.0",0.32,0.56,0.7,0.462
+Weighted RRF,"k=50, w_b=2.5, w_d=0.1",0.52,0.78,0.82,0.65
+Weighted RRF,"k=50, w_b=2.5, w_d=0.2",0.42,0.76,0.84,0.5923333333333334
+Weighted RRF,"k=50, w_b=2.5, w_d=0.3",0.38,0.72,0.88,0.5713333333333334
+Weighted RRF,"k=50, w_b=2.5, w_d=0.4",0.36,0.76,0.88,0.5636666666666666
+Weighted RRF,"k=50, w_b=2.5, w_d=0.5",0.38,0.64,0.86,0.5486666666666666
+Weighted RRF,"k=50, w_b=2.5, w_d=0.7",0.36,0.62,0.78,0.5123333333333333
+Weighted RRF,"k=50, w_b=2.5, w_d=1.0",0.32,0.58,0.74,0.4683333333333334
+Weighted RRF,"k=60, w_b=1.0, w_d=0.1",0.38,0.7,0.88,0.5686666666666667
+Weighted RRF,"k=60, w_b=1.0, w_d=0.2",0.36,0.64,0.84,0.526
+Weighted RRF,"k=60, w_b=1.0, w_d=0.3",0.34,0.58,0.78,0.49266666666666664
+Weighted RRF,"k=60, w_b=1.0, w_d=0.4",0.32,0.56,0.72,0.46266666666666667
+Weighted RRF,"k=60, w_b=1.0, w_d=0.5",0.32,0.56,0.7,0.462
+Weighted RRF,"k=60, w_b=1.0, w_d=0.7",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=60, w_b=1.0, w_d=1.0",0.28,0.56,0.66,0.42200000000000004
+Weighted RRF,"k=60, w_b=1.2, w_d=0.1",0.4,0.72,0.86,0.5773333333333334
+Weighted RRF,"k=60, w_b=1.2, w_d=0.2",0.38,0.68,0.86,0.552
+Weighted RRF,"k=60, w_b=1.2, w_d=0.3",0.36,0.6,0.78,0.5073333333333333
+Weighted RRF,"k=60, w_b=1.2, w_d=0.4",0.34,0.58,0.76,0.48666666666666664
+Weighted RRF,"k=60, w_b=1.2, w_d=0.5",0.32,0.56,0.7,0.45866666666666667
+Weighted RRF,"k=60, w_b=1.2, w_d=0.7",0.32,0.56,0.7,0.462
+Weighted RRF,"k=60, w_b=1.2, w_d=1.0",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=60, w_b=1.5, w_d=0.1",0.4,0.76,0.84,0.5823333333333334
+Weighted RRF,"k=60, w_b=1.5, w_d=0.2",0.36,0.76,0.88,0.5646666666666667
+Weighted RRF,"k=60, w_b=1.5, w_d=0.3",0.36,0.64,0.84,0.526
+Weighted RRF,"k=60, w_b=1.5, w_d=0.4",0.36,0.6,0.78,0.5073333333333333
+Weighted RRF,"k=60, w_b=1.5, w_d=0.5",0.34,0.58,0.76,0.48666666666666664
+Weighted RRF,"k=60, w_b=1.5, w_d=0.7",0.32,0.56,0.7,0.462
+Weighted RRF,"k=60, w_b=1.5, w_d=1.0",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF,"k=60, w_b=2.0, w_d=0.1",0.46,0.76,0.82,0.6083333333333334
+Weighted RRF,"k=60, w_b=2.0, w_d=0.2",0.38,0.7,0.88,0.5686666666666667
+Weighted RRF,"k=60, w_b=2.0, w_d=0.3",0.36,0.74,0.88,0.5586666666666666
+Weighted RRF,"k=60, w_b=2.0, w_d=0.4",0.36,0.64,0.84,0.526
+Weighted RRF,"k=60, w_b=2.0, w_d=0.5",0.36,0.6,0.78,0.5073333333333333
+Weighted RRF,"k=60, w_b=2.0, w_d=0.7",0.34,0.58,0.74,0.48166666666666663
+Weighted RRF,"k=60, w_b=2.0, w_d=1.0",0.32,0.56,0.7,0.462
+Weighted RRF,"k=60, w_b=2.5, w_d=0.1",0.48,0.78,0.82,0.6266666666666666
+Weighted RRF,"k=60, w_b=2.5, w_d=0.2",0.4,0.72,0.86,0.5773333333333334
+Weighted RRF,"k=60, w_b=2.5, w_d=0.3",0.34,0.76,0.88,0.5546666666666666
+Weighted RRF,"k=60, w_b=2.5, w_d=0.4",0.38,0.74,0.88,0.5643333333333334
+Weighted RRF,"k=60, w_b=2.5, w_d=0.5",0.36,0.64,0.84,0.526
+Weighted RRF,"k=60, w_b=2.5, w_d=0.7",0.36,0.58,0.78,0.5036666666666667
+Weighted RRF,"k=60, w_b=2.5, w_d=1.0",0.32,0.56,0.72,0.46266666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.3, min_d=0.6",0.4,0.74,0.88,0.5773333333333334
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.5, min_d=0.6",0.34,0.64,0.86,0.5223333333333333
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.7, min_d=0.6",0.32,0.6,0.8,0.495
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=1.0, min_d=0.6",0.3,0.56,0.68,0.446
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.3, min_d=0.6",0.42,0.76,0.88,0.599
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.5, min_d=0.6",0.36,0.72,0.88,0.5579999999999999
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.7, min_d=0.6",0.36,0.68,0.86,0.5356666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=1.0, min_d=0.6",0.32,0.6,0.8,0.496
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.3, min_d=0.6",0.44,0.76,0.84,0.6056666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.5, min_d=0.6",0.44,0.76,0.88,0.6033333333333334
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.7, min_d=0.6",0.36,0.72,0.88,0.5493333333333333
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=1.0, min_d=0.6",0.34,0.64,0.86,0.5223333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.3, min_d=0.6",0.38,0.68,0.88,0.556
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.5, min_d=0.6",0.32,0.6,0.78,0.4843333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.7, min_d=0.6",0.32,0.56,0.72,0.4693333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=1.0, min_d=0.6",0.28,0.56,0.68,0.43266666666666664
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.3, min_d=0.6",0.38,0.72,0.88,0.5656666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.5, min_d=0.6",0.36,0.64,0.86,0.5386666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.7, min_d=0.6",0.32,0.6,0.78,0.4886666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=1.0, min_d=0.6",0.32,0.56,0.72,0.4693333333333333
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.3, min_d=0.6",0.42,0.76,0.88,0.599
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.5, min_d=0.6",0.38,0.72,0.88,0.5636666666666666
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.7, min_d=0.6",0.36,0.64,0.86,0.5376666666666666
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=1.0, min_d=0.6",0.32,0.6,0.78,0.4843333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.3, min_d=0.6",0.34,0.58,0.78,0.49266666666666664
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.5, min_d=0.6",0.32,0.56,0.7,0.462
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.7, min_d=0.6",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=1.0, min_d=0.6",0.28,0.56,0.66,0.42200000000000004
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.3, min_d=0.6",0.36,0.64,0.84,0.526
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.5, min_d=0.6",0.34,0.58,0.76,0.48666666666666664
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.7, min_d=0.6",0.32,0.56,0.7,0.462
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=1.0, min_d=0.6",0.34,0.56,0.68,0.4713333333333333
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.3, min_d=0.6",0.36,0.74,0.88,0.5586666666666666
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.5, min_d=0.6",0.36,0.6,0.78,0.5073333333333333
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.7, min_d=0.6",0.34,0.58,0.74,0.48166666666666663
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=1.0, min_d=0.6",0.32,0.56,0.7,0.462
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.3, min_d=0.65",0.4,0.76,0.88,0.579
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.5, min_d=0.65",0.36,0.64,0.86,0.5333333333333333
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.7, min_d=0.65",0.34,0.6,0.8,0.506
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=1.0, min_d=0.65",0.32,0.56,0.68,0.456
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.3, min_d=0.65",0.42,0.76,0.88,0.599
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.5, min_d=0.65",0.36,0.74,0.88,0.5596666666666666
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.7, min_d=0.65",0.36,0.68,0.86,0.5366666666666666
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=1.0, min_d=0.65",0.34,0.6,0.8,0.507
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.3, min_d=0.65",0.44,0.76,0.84,0.6056666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.5, min_d=0.65",0.44,0.76,0.88,0.6066666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.7, min_d=0.65",0.36,0.74,0.88,0.551
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=1.0, min_d=0.65",0.36,0.64,0.86,0.5333333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.3, min_d=0.65",0.38,0.7,0.88,0.5576666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.5, min_d=0.65",0.34,0.6,0.78,0.4953333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.7, min_d=0.65",0.34,0.56,0.72,0.48033333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=1.0, min_d=0.65",0.28,0.56,0.68,0.436
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.3, min_d=0.65",0.38,0.72,0.88,0.5656666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.5, min_d=0.65",0.36,0.66,0.86,0.5403333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.7, min_d=0.65",0.34,0.6,0.78,0.4996666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=1.0, min_d=0.65",0.34,0.56,0.72,0.48033333333333333
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.3, min_d=0.65",0.42,0.76,0.88,0.599
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.5, min_d=0.65",0.38,0.74,0.88,0.5653333333333334
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.7, min_d=0.65",0.36,0.66,0.86,0.5393333333333333
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=1.0, min_d=0.65",0.34,0.6,0.78,0.4953333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.3, min_d=0.65",0.34,0.6,0.78,0.4943333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.5, min_d=0.65",0.34,0.56,0.7,0.473
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.7, min_d=0.65",0.36,0.56,0.7,0.48533333333333334
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=1.0, min_d=0.65",0.28,0.56,0.66,0.42533333333333334
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.3, min_d=0.65",0.36,0.66,0.84,0.5276666666666666
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.5, min_d=0.65",0.34,0.58,0.76,0.48766666666666664
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.7, min_d=0.65",0.34,0.56,0.7,0.473
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=1.0, min_d=0.65",0.36,0.56,0.7,0.48533333333333334
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.3, min_d=0.65",0.36,0.74,0.88,0.5586666666666666
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.5, min_d=0.65",0.36,0.62,0.78,0.509
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.7, min_d=0.65",0.34,0.58,0.74,0.48266666666666663
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=1.0, min_d=0.65",0.34,0.56,0.7,0.473
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.3, min_d=0.7",0.42,0.76,0.88,0.5956666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.5, min_d=0.7",0.36,0.68,0.86,0.5376666666666666
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.7, min_d=0.7",0.34,0.64,0.8,0.5103333333333333
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=1.0, min_d=0.7",0.32,0.58,0.7,0.46366666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.3, min_d=0.7",0.44,0.76,0.88,0.609
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.5, min_d=0.7",0.36,0.76,0.88,0.568
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.7, min_d=0.7",0.36,0.72,0.86,0.541
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=1.0, min_d=0.7",0.34,0.64,0.8,0.5113333333333333
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.3, min_d=0.7",0.46,0.76,0.84,0.6156666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.5, min_d=0.7",0.48,0.76,0.88,0.63
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.7, min_d=0.7",0.36,0.76,0.88,0.5593333333333333
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=1.0, min_d=0.7",0.36,0.68,0.86,0.5376666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.3, min_d=0.7",0.38,0.72,0.88,0.5660000000000001
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.5, min_d=0.7",0.34,0.64,0.78,0.4996666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.7, min_d=0.7",0.34,0.6,0.72,0.4846666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=1.0, min_d=0.7",0.3,0.58,0.7,0.45366666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.3, min_d=0.7",0.42,0.72,0.88,0.589
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.5, min_d=0.7",0.36,0.68,0.86,0.5486666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.7, min_d=0.7",0.34,0.64,0.78,0.504
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=1.0, min_d=0.7",0.34,0.6,0.72,0.4846666666666667
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.3, min_d=0.7",0.46,0.76,0.88,0.619
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.5, min_d=0.7",0.38,0.76,0.88,0.5736666666666667
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.7, min_d=0.7",0.36,0.68,0.86,0.5476666666666666
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=1.0, min_d=0.7",0.34,0.64,0.78,0.4996666666666667
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.3, min_d=0.7",0.34,0.62,0.78,0.5003333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.5, min_d=0.7",0.34,0.6,0.7,0.47733333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.7, min_d=0.7",0.36,0.58,0.7,0.489
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=1.0, min_d=0.7",0.3,0.58,0.7,0.446
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.3, min_d=0.7",0.36,0.68,0.84,0.536
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.5, min_d=0.7",0.34,0.62,0.76,0.49200000000000005
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.7, min_d=0.7",0.34,0.6,0.7,0.47733333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=1.0, min_d=0.7",0.36,0.58,0.7,0.489
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.3, min_d=0.7",0.4,0.74,0.88,0.5786666666666667
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.5, min_d=0.7",0.36,0.64,0.78,0.5173333333333333
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.7, min_d=0.7",0.34,0.62,0.74,0.48700000000000004
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=1.0, min_d=0.7",0.34,0.6,0.7,0.47733333333333333
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.3, min_d=0.75",0.4,0.74,0.86,0.579
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.5, min_d=0.75",0.36,0.64,0.84,0.5326666666666666
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.7, min_d=0.75",0.34,0.6,0.76,0.49700000000000005
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=1.0, min_d=0.75",0.32,0.58,0.66,0.4513333333333333
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.3, min_d=0.75",0.42,0.76,0.86,0.594
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.5, min_d=0.75",0.36,0.74,0.86,0.5613333333333334
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.7, min_d=0.75",0.36,0.68,0.84,0.536
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=1.0, min_d=0.75",0.34,0.6,0.76,0.498
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.3, min_d=0.75",0.44,0.76,0.82,0.6016666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.5, min_d=0.75",0.46,0.76,0.86,0.6116666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.7, min_d=0.75",0.36,0.74,0.86,0.5526666666666666
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=1.0, min_d=0.75",0.36,0.64,0.84,0.5326666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.3, min_d=0.75",0.38,0.68,0.86,0.5576666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.5, min_d=0.75",0.34,0.6,0.74,0.4896666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.7, min_d=0.75",0.34,0.58,0.68,0.4696666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=1.0, min_d=0.75",0.3,0.58,0.66,0.44133333333333336
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.3, min_d=0.75",0.4,0.72,0.86,0.574
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.5, min_d=0.75",0.36,0.64,0.84,0.5403333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.7, min_d=0.75",0.34,0.6,0.74,0.494
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=1.0, min_d=0.75",0.34,0.58,0.68,0.4696666666666667
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.3, min_d=0.75",0.44,0.76,0.86,0.6006666666666667
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.5, min_d=0.75",0.38,0.72,0.86,0.5653333333333334
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.7, min_d=0.75",0.36,0.64,0.84,0.5393333333333333
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=1.0, min_d=0.75",0.34,0.6,0.74,0.4896666666666667
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.3, min_d=0.75",0.34,0.58,0.74,0.4903333333333333
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.5, min_d=0.75",0.34,0.58,0.66,0.4656666666666667
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.7, min_d=0.75",0.36,0.58,0.66,0.4756666666666667
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=1.0, min_d=0.75",0.3,0.56,0.66,0.433
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.3, min_d=0.75",0.36,0.64,0.82,0.5266666666666666
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.5, min_d=0.75",0.34,0.58,0.72,0.48200000000000004
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.7, min_d=0.75",0.34,0.58,0.66,0.4656666666666667
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=1.0, min_d=0.75",0.36,0.58,0.66,0.4756666666666667
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.3, min_d=0.75",0.38,0.7,0.86,0.5603333333333333
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.5, min_d=0.75",0.36,0.6,0.76,0.508
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.7, min_d=0.75",0.34,0.58,0.7,0.47700000000000004
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=1.0, min_d=0.75",0.34,0.58,0.66,0.4656666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.3, min_d=0.8",0.4,0.76,0.86,0.5773333333333334
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.5, min_d=0.8",0.34,0.66,0.84,0.5233333333333333
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=0.7, min_d=0.8",0.32,0.58,0.76,0.4776666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.0, w_d=1.0, min_d=0.8",0.32,0.54,0.62,0.43366666666666664
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.3, min_d=0.8",0.38,0.78,0.86,0.5756666666666667
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.5, min_d=0.8",0.38,0.74,0.86,0.568
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=0.7, min_d=0.8",0.34,0.7,0.84,0.5276666666666666
+Weighted RRF + Threshold,"k=20, w_b=1.5, w_d=1.0, min_d=0.8",0.32,0.58,0.76,0.4786666666666667
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.3, min_d=0.8",0.4,0.78,0.82,0.5833333333333334
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.5, min_d=0.8",0.42,0.78,0.86,0.5933333333333334
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=0.7, min_d=0.8",0.36,0.74,0.86,0.5493333333333333
+Weighted RRF + Threshold,"k=20, w_b=2.0, w_d=1.0, min_d=0.8",0.34,0.66,0.84,0.5233333333333333
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.3, min_d=0.8",0.36,0.72,0.86,0.5476666666666666
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.5, min_d=0.8",0.32,0.56,0.76,0.4726666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=0.7, min_d=0.8",0.32,0.54,0.64,0.442
+Weighted RRF + Threshold,"k=30, w_b=1.0, w_d=1.0, min_d=0.8",0.3,0.54,0.62,0.4236666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.3, min_d=0.8",0.38,0.74,0.86,0.5623333333333334
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.5, min_d=0.8",0.34,0.66,0.82,0.5246666666666667
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=0.7, min_d=0.8",0.32,0.56,0.76,0.47700000000000004
+Weighted RRF + Threshold,"k=30, w_b=1.5, w_d=1.0, min_d=0.8",0.32,0.54,0.64,0.442
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.3, min_d=0.8",0.4,0.78,0.86,0.579
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.5, min_d=0.8",0.36,0.74,0.86,0.5536666666666666
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=0.7, min_d=0.8",0.34,0.66,0.82,0.5236666666666667
+Weighted RRF + Threshold,"k=30, w_b=2.0, w_d=1.0, min_d=0.8",0.32,0.56,0.76,0.4726666666666667
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.3, min_d=0.8",0.32,0.54,0.76,0.469
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.5, min_d=0.8",0.32,0.54,0.62,0.43799999999999994
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=0.7, min_d=0.8",0.34,0.54,0.62,0.44799999999999995
+Weighted RRF + Threshold,"k=60, w_b=1.0, w_d=1.0, min_d=0.8",0.3,0.54,0.62,0.41700000000000004
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.3, min_d=0.8",0.34,0.62,0.8,0.502
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.5, min_d=0.8",0.32,0.54,0.7,0.456
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=0.7, min_d=0.8",0.32,0.54,0.62,0.43799999999999994
+Weighted RRF + Threshold,"k=60, w_b=1.5, w_d=1.0, min_d=0.8",0.34,0.54,0.62,0.44799999999999995
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.3, min_d=0.8",0.34,0.72,0.84,0.5346666666666667
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.5, min_d=0.8",0.34,0.56,0.76,0.4846666666666667
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=0.7, min_d=0.8",0.32,0.54,0.66,0.447
+Weighted RRF + Threshold,"k=60, w_b=2.0, w_d=1.0, min_d=0.8",0.32,0.54,0.62,0.43799999999999994
+BM25 Protection + RRF,"k=20, w_d=0.3, margin=1.2",0.48,0.76,0.88,0.6256666666666666
+BM25 Protection + RRF,"k=20, w_d=0.5, margin=1.2",0.46,0.7,0.86,0.5993333333333333
+BM25 Protection + RRF,"k=20, w_d=0.7, margin=1.2",0.46,0.7,0.82,0.6003333333333333
+BM25 Protection + RRF,"k=20, w_d=1.0, margin=1.2",0.44,0.66,0.74,0.5603333333333333
+BM25 Protection + RRF,"k=30, w_d=0.3, margin=1.2",0.5,0.74,0.88,0.632
+BM25 Protection + RRF,"k=30, w_d=0.5, margin=1.2",0.46,0.7,0.82,0.5946666666666667
+BM25 Protection + RRF,"k=30, w_d=0.7, margin=1.2",0.46,0.66,0.78,0.5836666666666667
+BM25 Protection + RRF,"k=30, w_d=1.0, margin=1.2",0.42,0.66,0.74,0.547
+BM25 Protection + RRF,"k=60, w_d=0.3, margin=1.2",0.48,0.68,0.82,0.5996666666666667
+BM25 Protection + RRF,"k=60, w_d=0.5, margin=1.2",0.46,0.66,0.76,0.5763333333333334
+BM25 Protection + RRF,"k=60, w_d=0.7, margin=1.2",0.48,0.66,0.74,0.5856666666666667
+BM25 Protection + RRF,"k=60, w_d=1.0, margin=1.2",0.42,0.66,0.74,0.5403333333333333
+BM25 Protection + RRF,"k=20, w_d=0.3, margin=1.5",0.4,0.74,0.88,0.5773333333333334
+BM25 Protection + RRF,"k=20, w_d=0.5, margin=1.5",0.36,0.64,0.86,0.5323333333333333
+BM25 Protection + RRF,"k=20, w_d=0.7, margin=1.5",0.34,0.6,0.8,0.505
+BM25 Protection + RRF,"k=20, w_d=1.0, margin=1.5",0.32,0.56,0.68,0.456
+BM25 Protection + RRF,"k=30, w_d=0.3, margin=1.5",0.4,0.68,0.88,0.5660000000000001
+BM25 Protection + RRF,"k=30, w_d=0.5, margin=1.5",0.34,0.6,0.78,0.4943333333333333
+BM25 Protection + RRF,"k=30, w_d=0.7, margin=1.5",0.34,0.56,0.72,0.4793333333333333
+BM25 Protection + RRF,"k=30, w_d=1.0, margin=1.5",0.3,0.56,0.68,0.44266666666666665
+BM25 Protection + RRF,"k=60, w_d=0.3, margin=1.5",0.36,0.58,0.78,0.5026666666666667
+BM25 Protection + RRF,"k=60, w_d=0.5, margin=1.5",0.34,0.56,0.7,0.47200000000000003
+BM25 Protection + RRF,"k=60, w_d=0.7, margin=1.5",0.36,0.56,0.68,0.48133333333333334
+BM25 Protection + RRF,"k=60, w_d=1.0, margin=1.5",0.3,0.56,0.66,0.43200000000000005
+BM25 Protection + RRF,"k=20, w_d=0.3, margin=2.0",0.4,0.74,0.88,0.5773333333333334
+BM25 Protection + RRF,"k=20, w_d=0.5, margin=2.0",0.34,0.64,0.86,0.5223333333333333
+BM25 Protection + RRF,"k=20, w_d=0.7, margin=2.0",0.32,0.6,0.8,0.495
+BM25 Protection + RRF,"k=20, w_d=1.0, margin=2.0",0.3,0.56,0.68,0.446
+BM25 Protection + RRF,"k=30, w_d=0.3, margin=2.0",0.38,0.68,0.88,0.556
+BM25 Protection + RRF,"k=30, w_d=0.5, margin=2.0",0.32,0.6,0.78,0.4843333333333333
+BM25 Protection + RRF,"k=30, w_d=0.7, margin=2.0",0.32,0.56,0.72,0.4693333333333333
+BM25 Protection + RRF,"k=30, w_d=1.0, margin=2.0",0.28,0.56,0.68,0.43266666666666664
+BM25 Protection + RRF,"k=60, w_d=0.3, margin=2.0",0.34,0.58,0.78,0.49266666666666664
+BM25 Protection + RRF,"k=60, w_d=0.5, margin=2.0",0.32,0.56,0.7,0.462
+BM25 Protection + RRF,"k=60, w_d=0.7, margin=2.0",0.34,0.56,0.68,0.4713333333333333
+BM25 Protection + RRF,"k=60, w_d=1.0, margin=2.0",0.28,0.56,0.66,0.42200000000000004
+BM25 Protection + RRF,"k=20, w_d=0.3, margin=3.0",0.4,0.74,0.88,0.5773333333333334
+BM25 Protection + RRF,"k=20, w_d=0.5, margin=3.0",0.34,0.64,0.86,0.5223333333333333
+BM25 Protection + RRF,"k=20, w_d=0.7, margin=3.0",0.32,0.6,0.8,0.495
+BM25 Protection + RRF,"k=20, w_d=1.0, margin=3.0",0.3,0.56,0.68,0.446
+BM25 Protection + RRF,"k=30, w_d=0.3, margin=3.0",0.38,0.68,0.88,0.556
+BM25 Protection + RRF,"k=30, w_d=0.5, margin=3.0",0.32,0.6,0.78,0.4843333333333333
+BM25 Protection + RRF,"k=30, w_d=0.7, margin=3.0",0.32,0.56,0.72,0.4693333333333333
+BM25 Protection + RRF,"k=30, w_d=1.0, margin=3.0",0.28,0.56,0.68,0.43266666666666664
+BM25 Protection + RRF,"k=60, w_d=0.3, margin=3.0",0.34,0.58,0.78,0.49266666666666664
+BM25 Protection + RRF,"k=60, w_d=0.5, margin=3.0",0.32,0.56,0.7,0.462
+BM25 Protection + RRF,"k=60, w_d=0.7, margin=3.0",0.34,0.56,0.68,0.4713333333333333
+BM25 Protection + RRF,"k=60, w_d=1.0, margin=3.0",0.28,0.56,0.66,0.42200000000000004
+Alpha-Fusion Min-Max,"alpha=0.5, thresh=0.0",0.22,0.62,0.7,0.4033333333333334
+Alpha-Fusion Min-Max,"alpha=0.5, thresh=0.65",0.22,0.62,0.7,0.4033333333333334
+Alpha-Fusion Min-Max,"alpha=0.5, thresh=0.7",0.22,0.62,0.7,0.4033333333333334
+Alpha-Fusion Min-Max,"alpha=0.5, thresh=0.75",0.22,0.62,0.7,0.4033333333333334
+Alpha-Fusion Min-Max,"alpha=0.6, thresh=0.0",0.44,0.76,0.8,0.6
+Alpha-Fusion Min-Max,"alpha=0.6, thresh=0.65",0.44,0.76,0.8,0.6
+Alpha-Fusion Min-Max,"alpha=0.6, thresh=0.7",0.44,0.76,0.8,0.6
+Alpha-Fusion Min-Max,"alpha=0.6, thresh=0.75",0.44,0.76,0.8,0.6
+Alpha-Fusion Min-Max,"alpha=0.65, thresh=0.0",0.54,0.78,0.82,0.6556666666666666
+Alpha-Fusion Min-Max,"alpha=0.65, thresh=0.65",0.54,0.78,0.82,0.6556666666666666
+Alpha-Fusion Min-Max,"alpha=0.65, thresh=0.7",0.56,0.78,0.82,0.6656666666666666
+Alpha-Fusion Min-Max,"alpha=0.65, thresh=0.75",0.56,0.78,0.82,0.6656666666666666
+Alpha-Fusion Min-Max,"alpha=0.7, thresh=0.0",0.56,0.78,0.82,0.6623333333333333
+Alpha-Fusion Min-Max,"alpha=0.7, thresh=0.65",0.56,0.78,0.82,0.6623333333333333
+Alpha-Fusion Min-Max,"alpha=0.7, thresh=0.7",0.58,0.78,0.82,0.6723333333333333
+Alpha-Fusion Min-Max,"alpha=0.7, thresh=0.75",0.58,0.78,0.82,0.6723333333333333
+Alpha-Fusion Min-Max,"alpha=0.75, thresh=0.0",0.54,0.78,0.82,0.6523333333333333
+Alpha-Fusion Min-Max,"alpha=0.75, thresh=0.65",0.54,0.78,0.82,0.6523333333333333
+Alpha-Fusion Min-Max,"alpha=0.75, thresh=0.7",0.54,0.78,0.82,0.6523333333333333
+Alpha-Fusion Min-Max,"alpha=0.75, thresh=0.75",0.54,0.78,0.82,0.6523333333333333
+Alpha-Fusion Min-Max,"alpha=0.8, thresh=0.0",0.58,0.78,0.82,0.6766666666666667
+Alpha-Fusion Min-Max,"alpha=0.8, thresh=0.65",0.58,0.78,0.82,0.6766666666666667
+Alpha-Fusion Min-Max,"alpha=0.8, thresh=0.7",0.58,0.78,0.82,0.6766666666666667
+Alpha-Fusion Min-Max,"alpha=0.8, thresh=0.75",0.58,0.78,0.82,0.6766666666666667
+Alpha-Fusion Min-Max,"alpha=0.85, thresh=0.0",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.85, thresh=0.65",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.85, thresh=0.7",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.85, thresh=0.75",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.9, thresh=0.0",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.9, thresh=0.65",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.9, thresh=0.7",0.58,0.8,0.82,0.6816666666666668
+Alpha-Fusion Min-Max,"alpha=0.9, thresh=0.75",0.58,0.8,0.82,0.6816666666666668

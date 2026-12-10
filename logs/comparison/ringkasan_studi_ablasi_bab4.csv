@@ -1,0 +1,5 @@
+Skenario,Strategi Chunking,Metode Retrieval,Hit Rate@1,Hit Rate@3,Hit Rate@5,MRR,Avg Latency (ms)
+Skenario A (Baseline: Fixed BM25),fixed,bm25,56.00%,68.00%,74.00%,0.6197,1.51 ms
+Skenario B (Fixed Hybrid BM25+Dense),fixed,hybrid,54.00%,68.00%,78.00%,0.6273,58.86 ms
+Skenario C (Semantic BM25),semantic,bm25,58.00%,78.00%,82.00%,0.6733,1.75 ms
+Skenario D (Usulan: Semantic Hybrid RRF),semantic,hybrid_rrf,60.00%,80.00%,88.00%,0.7057,55.94 ms

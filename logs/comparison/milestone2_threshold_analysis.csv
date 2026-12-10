@@ -1,0 +1,13 @@
+Tipe_Threshold,Konfigurasi_Threshold,Nilai_Ambang,Rata2_Kandidat_Lolos,Noise_Dibuang (%),Precision_Lolos (%),Recall_Hit_Rate (%),F1_Harmonik (%),Query_Tanpa_Konteks
+top_k,Baseline Top-10 (Tanpa Filtering),10.00,10.00,0.00%,9.20%,92.00%,16.73%,0
+top_k,Pemotongan Kardinalitas Top-5 (Konfigurasi Sistem),5.00,5.00,54.63%,17.60%,88.00%,29.33%,0
+top_k,Pemotongan Kardinalitas Top-3 (Ketat),3.00,3.00,75.77%,26.67%,80.00%,40.00%,0
+abs_rrf,Persentil P10 Skor Weighted RRF,0.029412,9.24,8.37%,9.96%,92.00%,17.97%,0
+abs_rrf,Persentil P25 Skor Weighted RRF,0.030303,7.80,24.01%,11.54%,90.00%,20.45%,0
+abs_rrf,Persentil P50 Skor Weighted RRF,0.031746,5.02,54.41%,17.53%,88.00%,29.24%,0
+abs_rrf,Persentil P75 Skor Weighted RRF,0.033651,2.50,77.97%,20.00%,50.00%,28.57%,5
+abs_rrf,Persentil P90 Skor Weighted RRF,0.036159,1.00,93.17%,38.00%,38.00%,38.00%,14
+rel_top1,Rasio >= 50% Skor Top-1 (Skor Sistem Aktual),0.50,10.00,0.00%,9.20%,92.00%,16.73%,0
+rel_top1,Rasio >= 70% Skor Top-1 (Skor Sistem Aktual),0.70,10.00,0.00%,9.20%,92.00%,16.73%,0
+rel_top1,Rasio >= 85% Skor Top-1 (Skor Sistem Aktual),0.85,6.22,41.41%,14.47%,90.00%,24.93%,0
+rel_top1,Rasio >= 90% Skor Top-1 (Skor Sistem Aktual),0.90,4.08,64.32%,20.59%,84.00%,33.07%,0

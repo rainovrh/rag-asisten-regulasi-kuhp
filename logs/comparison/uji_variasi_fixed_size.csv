@@ -1,0 +1,9 @@
+Metode_Retrieval,Chunk_Size_Token,Jumlah_Chunk,Hit@1,Hit@3,Hit@5,MRR,Avg_Latency_ms
+BM25 (Skenario A),128,865,52.00%,66.00%,72.00%,0.5973,2.70 ms
+Hybrid RRF (Skenario B),128,865,50.00%,66.00%,78.00%,0.5927,63.47 ms
+BM25 (Skenario A),256,623,54.00%,68.00%,74.00%,0.6097,2.10 ms
+Hybrid RRF (Skenario B),256,623,54.00%,68.00%,78.00%,0.6230,63.27 ms
+BM25 (Skenario A),384,611,56.00%,68.00%,74.00%,0.6197,1.69 ms
+Hybrid RRF (Skenario B),384,611,54.00%,68.00%,78.00%,0.6273,61.19 ms
+BM25 (Skenario A),500,606,56.00%,68.00%,74.00%,0.6197,2.29 ms
+Hybrid RRF (Skenario B),500,606,54.00%,68.00%,78.00%,0.6273,75.28 ms

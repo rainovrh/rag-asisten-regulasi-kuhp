@@ -22,7 +22,7 @@
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-10" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Original Text of KUHP PDF/TXT" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 1</b><br>Original Text of KUHP<br>(UU No. 1/2023 PDF/TXT)" vertex="1">
           <mxGeometry height="40" width="120" x="105" y="50" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-11" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-3">
@@ -34,7 +34,7 @@
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-12" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Hierarchical Semantic Chunking" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 3</b><br>Hierarchical Semantic Chunking<br>(Tri-Blok, 643 Chunks)" vertex="1">
           <mxGeometry height="40" width="120" x="105" y="190" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-19" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-9">
@@ -49,19 +49,19 @@
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-14" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Dense Embedding: IndoBERT" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 6</b><br>Dense Embedding: IndoBERT<br>(768-d, L2-Normalized)" vertex="1">
           <mxGeometry height="40" width="120" x="170" y="370" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="VectorDB: FAISS IndexFlatIP" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 7</b><br>VectorDB: FAISS IndexFlatIP<br>(Cosine Sim, 1.88 MB)" vertex="1">
           <mxGeometry height="40" width="120" x="170" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Sparse Indexing: BM25" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 5</b><br>Sparse Indexing: BM25<br>(BM25Okapi Inverted Index)" vertex="1">
           <mxGeometry height="40" width="120" x="40" y="370" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-27" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="User Legal Case Inquiry" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 8</b><br>User Legal Case Inquiry<br>(Input Kueri Kasus Alami)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="40" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-28" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-23">
@@ -79,43 +79,43 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Query Normalization" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 9</b><br>Query Normalization<br>(Regex &amp; Case Folding)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="110" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-31" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="BM25 Lexical Search Top-K" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 10</b><br>BM25 Lexical Search<br>(Top-K Candidates)" vertex="1">
           <mxGeometry height="40" width="120" x="360" y="180" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-32" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="FAISS Semantic Search Top-K" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 11</b><br>FAISS Semantic Search<br>(Cosine Thresh &ge; 0.5)" vertex="1">
           <mxGeometry height="40" width="120" x="500" y="180" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-33" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-25" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Reciprocal Rank Fusion k=60" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 12</b><br><b>Weighted RRF (0.65 : 0.35)</b><br>(k=60, Cosine Filter &ge; 0.5)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="250" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-48" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-26" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-36">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Top-K Re-ranked Legal Chunks" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 13</b><br>Top-K Re-ranked Legal Chunks<br>(Top-5 Chunks + Metadata)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="320" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-35" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-36" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-38">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Augmented Prompt Builder" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 14</b><br>Augmented Prompt Builder<br>(Injeksi Konteks Tri-Blok)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="450" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-37" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-38" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-40">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="LLM Llama-3 8B / Model Generatif" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 15</b><br><b>Groq API Cloud LLM Engine</b><br>(Qwen-2.5 / Llama-3.3, temp=0.1)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="520" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-39" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-40" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-41">
@@ -130,31 +130,31 @@
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-51" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Jawaban Hukum + Sitasi Pasal Asli" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 17</b><br>Structured Legal Response<br>(Format Tri-Blok Markdown)" vertex="1">
           <mxGeometry height="40" width="120" x="430" y="660" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-44" edge="1" parent="1" source="Y3x06ytvb9vl-Fs-aq3J-45" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Y3x06ytvb9vl-Fs-aq3J-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="50 Golden Dataset Scenarios" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 19</b><br>50 Golden Dataset Scenarios<br>(Buku I &amp; II KUHP Ground Truth)" vertex="1">
           <mxGeometry height="40" width="120" x="495" y="790" as="geometry" />
         </mxCell>
         <mxCell id="Y3x06ytvb9vl-Fs-aq3J-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="RAGAS Evaluator &amp;amp; Retrieval Metrics" vertex="1">
           <mxGeometry height="40" width="120" x="495" y="860" as="geometry" />
         </mxCell>
-        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="UI User Streamlit / Web" vertex="1">
+        <mxCell id="Y3x06ytvb9vl-Fs-aq3J-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="<b>Kotak 18</b><br>UI User Streamlit / Web<br>(app.py &amp; Expander Naskah)" vertex="1">
           <mxGeometry height="40" width="120" x="365" y="790" as="geometry" />
         </mxCell>
-        <mxCell id="0r4QLLlF9b8LMI7jDvwc-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLOK 1: Knowledge Base and Preprocessing" vertex="1">
+        <mxCell id="0r4QLLlF9b8LMI7jDvwc-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="<b>BLOK 1: Knowledge Base &amp; Preprocessing</b>" vertex="1">
           <mxGeometry height="30" width="248" x="42" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="0r4QLLlF9b8LMI7jDvwc-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLOK 2: Representation and Indexing" vertex="1">
+        <mxCell id="0r4QLLlF9b8LMI7jDvwc-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="<b>BLOK 2: Hybrid Retrieval &amp; Fusion (Kueri &amp; Fusi)</b>" vertex="1">
           <mxGeometry height="30" width="248" x="363" y="10" as="geometry" />
         </mxCell>
         <mxCell id="0r4QLLlF9b8LMI7jDvwc-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLOK 3: Hybrid Retrieval &amp;amp; Indexing" vertex="1">
           <mxGeometry height="30" width="110" x="42" y="445" as="geometry" />
         </mxCell>
-        <mxCell id="0r4QLLlF9b8LMI7jDvwc-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLOK 4: LLM Answer Generation" vertex="1">
+        <mxCell id="0r4QLLlF9b8LMI7jDvwc-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="<b>BLOK 4: LLM Answer Generation (Penalaran)</b>" vertex="1">
           <mxGeometry height="30" width="110" x="574" y="535" as="geometry" />
         </mxCell>
         <mxCell id="0r4QLLlF9b8LMI7jDvwc-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BLOK 5: Evaluation &amp;amp; User Interface" vertex="1">
